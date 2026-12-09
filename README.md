@@ -1,6 +1,6 @@
 [![Python application](https://github.com/jernsting/GEM/actions/workflows/lint_and_test.yml/badge.svg)](https://github.com/jernsting/GEM/actions/workflows/lint_and_test.yml)
 [![Coverage Status](https://coveralls.io/repos/github/jernsting/GEM/badge.svg?branch=master)](https://coveralls.io/github/jernsting/GEM?branch=master)
-[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=jernsting_GEM&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=jernsting_GEM)
+[![Quality gate status](https://sonarcloud.io/api/project_badges/measure?project=jernsting_nxt_gem&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=jernsting_nxt_gem)
 
 # nxt_gem: Graph Embedding Methods
 This package is an updated version of the GEM package of [palash1992](https://github.com/palash1992/GEM/).
